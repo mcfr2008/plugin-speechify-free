@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="th" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ลองเสียงประกาศ</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="lib/tabler/tabler.min.css">
+  <link rel="stylesheet" href="lib/sarabun/sarabun.css">
+  <link rel="stylesheet" href="page.css">
+  <script type="module" src="page.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="d-none" aria-hidden="true">
+    <symbol id="i-adjustments" viewBox="0 0 24 24"><path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M6 4v4" /><path d="M6 12v8" /><path d="M10 16a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M12 4v10" /><path d="M12 18v2" /><path d="M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M18 4v1" /><path d="M18 9v11" /></symbol>
+    <symbol id="i-alert-circle" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 8v4" /><path d="M12 16h.01" /></symbol>
+    <symbol id="i-alert-triangle" viewBox="0 0 24 24"><path d="M12 9v4" /><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" /><path d="M12 16h.01" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10" /></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6l6 -6" /></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M7 8l-4 4l4 4" /><path d="M17 8l4 4l-4 4" /><path d="M14 4l-4 16" /></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 11l5 5l5 -5" /><path d="M12 4l0 12" /></symbol>
+    <symbol id="i-info-circle" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 9h.01" /><path d="M11 12h1v4h1" /></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M14 8v-2a2 2 0 0 0 -2 -2h-7a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2 -2v-2" /><path d="M9 12h12l-3 -3" /><path d="M18 15l3 -3" /></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" /></symbol>
+    <symbol id="i-player-play" viewBox="0 0 24 24"><path d="M7 4v16l13 -8l-13 -8" /></symbol>
+    <symbol id="i-player-stop" viewBox="0 0 24 24"><path d="M5 7a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -10" /></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" /></symbol>
+    <symbol id="i-speakerphone" viewBox="0 0 24 24"><path d="M18 8a3 3 0 0 1 0 6" /><path d="M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5" /><path d="M12 8l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8" /></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" /></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M15 8a5 5 0 0 1 0 8" /><path d="M17.7 5a9 9 0 0 1 0 14" /><path d="M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5" /></symbol>
+  </svg>
+  <a href="#content" class="visually-hidden-focusable skip-link">ข้ามไปที่เนื้อหา</a>
+
+  <div class="page">
+    <header class="navbar d-print-none">
+      <div class="container-xl">
+        <div class="navbar-brand">
+          <svg class="icon text-primary" aria-hidden="true"><use href="#i-speakerphone"/></svg>
+          ลองเสียงประกาศ
+        </div>
+        <div class="d-flex align-items-center gap-2 navbar-tools">
+          <span class="badge bg-yellow-lt d-none" id="trial">โหมดทดลอง</span>
+          <button type="button" class="btn" id="theme">
+            <svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><span>โหมดมืด</span>
+          </button>
+          <button type="button" class="btn d-none" id="logout">
+            <svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg><span>ออกจากระบบ</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <noscript><div class="container-xl py-4"><div class="alert alert-warning">หน้านี้ต้องเปิดใช้ JavaScript ในเบราว์เซอร์</div></div></noscript>
+
+      <section class="container container-tight py-5 d-none" id="login" aria-labelledby="login-title">
+        <div class="card card-md">
+          <div class="card-body">
+            <h1 class="h2 text-center mb-4" id="login-title">เข้าสู่ระบบ</h1>
+            <div class="alert alert-danger d-none" role="alert" id="login-error"></div>
+            <form id="login-form" novalidate>
+              <div class="mb-3">
+                <label class="form-label" for="username">ชื่อผู้ใช้</label>
+                <input class="form-control" id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="password">รหัสผ่าน</label>
+                <input class="form-control" id="password" name="password" type="password" autocomplete="current-password" required>
+              </div>
+              <button type="submit" class="btn btn-primary w-100" id="login-submit">เข้าสู่ระบบ</button>
+            </form>
+            <p class="text-secondary mt-3 mb-0">ใช้บัญชีเดียวกับโปรแกรมอื่นของบริษัท</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="container-xl py-4" id="loading" role="status">กำลังเปิดหน้า…</div>
+
+      <section class="container-xl py-4 d-none" id="failed" aria-labelledby="failed-title">
+        <div class="alert alert-danger" role="alert">
+          <svg class="icon alert-icon" aria-hidden="true"><use href="#i-alert-circle"/></svg>
+          <div>
+            <h1 class="alert-title" id="failed-title">เปิดหน้านี้ไม่ได้</h1>
+            <div id="failed-text"></div>
+            <button type="button" class="btn mt-3" id="retry"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>ลองอีกครั้ง</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="container-xl py-4 d-none" id="work">
+        <h1 class="visually-hidden">ลองเสียงประกาศ</h1>
+        <div class="row gy-4 gx-0 gx-lg-4 align-items-start">
+          <form class="col-lg-7" id="form" novalidate>
+            <div class="card">
+              <div class="card-body">
+                <fieldset class="mb-4">
+                  <legend class="form-label">ภาษาของข้อความ</legend>
+                  <div class="form-selectgroup" id="languages"></div>
+                </fieldset>
+
+                <div class="mb-4">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <label class="form-label mb-0" for="text">ข้อความประกาศ</label>
+                    <button type="button" class="btn btn-sm example" id="example">ใส่ข้อความตัวอย่าง</button>
+                  </div>
+                  <textarea class="form-control" id="text" rows="5" maxlength="5000" aria-describedby="text-help text-count"></textarea>
+                  <div class="d-flex justify-content-between gap-3 mt-2 text-secondary">
+                    <span id="text-help"></span>
+                    <span id="text-count" class="text-nowrap numbers"></span>
+                  </div>
+                </div>
+
+                <fieldset class="mb-4">
+                  <legend class="form-label">ใช้ในสถานการณ์</legend>
+                  <div class="form-selectgroup" id="presets"></div>
+                  <p class="text-secondary mt-2 mb-0" id="preset-help"></p>
+                </fieldset>
+
+                <div class="mb-4">
+                  <label class="form-label" for="voice">เสียงผู้อ่าน</label>
+                  <select class="form-select" id="voice"></select>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label d-flex justify-content-between" for="rate"><span>ความเร็ว</span><output class="numbers" id="rate-value" for="rate"></output></label>
+                  <div class="btn-group w-100 mb-2" role="group" aria-label="เลือกความเร็ว">
+                    <button type="button" class="btn" data-rate="0.8">ช้า</button>
+                    <button type="button" class="btn" data-rate="">ปกติ</button>
+                    <button type="button" class="btn" data-rate="1.2">เร็ว</button>
+                  </div>
+                  <input type="range" class="form-range" id="rate" min="0.5" max="2" step="0.05">
+                </div>
+
+                <div class="row g-3 mb-4">
+                  <div class="col-sm-6">
+                    <label class="form-label" for="chime">เสียงนำ</label>
+                    <select class="form-select" id="chime" aria-describedby="chime-help">
+                      <option value="none">ไม่มี</option>
+                      <option value="soft">เสียงเบาๆ</option>
+                      <option value="two-tone">ติ๊งต่อง</option>
+                      <option value="alarm">เสียงเหตุฉุกเฉิน</option>
+                    </select>
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label" for="repeat">จำนวนรอบที่อ่าน</label>
+                    <select class="form-select" id="repeat">
+                      <option value="1">1 รอบ</option>
+                      <option value="2">2 รอบ</option>
+                      <option value="3">3 รอบ</option>
+                      <option value="4">4 รอบ</option>
+                      <option value="5">5 รอบ</option>
+                    </select>
+                  </div>
+                  <p class="text-secondary mb-0 d-none" id="chime-help">เสียงนี้ดัง ลดเสียงลำโพงก่อนฟัง และใช้แทนระบบเตือนภัยของอาคารไม่ได้</p>
+                </div>
+
+                <div class="mb-4" id="second">
+                  <label class="form-check mb-2"><input class="form-check-input" type="checkbox" id="then-english"><span class="form-check-label">อ่านภาษาอังกฤษต่อ</span></label>
+                  <div class="d-none" id="english-box">
+                    <label class="form-label" for="english">ข้อความภาษาอังกฤษ</label>
+                    <textarea class="form-control" id="english" rows="4" maxlength="5000" lang="en-US" aria-describedby="english-help"></textarea>
+                    <p class="text-secondary mt-2 mb-0" id="english-help">เขียนคำแปลเอง โปรแกรมไม่แปลให้ และตรวจไม่ได้ว่าความหมายตรงกันไหม</p>
+                  </div>
+                </div>
+
+                <details class="more">
+                  <summary><svg class="icon" aria-hidden="true"><use href="#i-adjustments"/></svg><span>ปรับเสียง</span><span class="badge bg-blue-lt d-none" id="changed">ปรับแล้ว</span><svg class="icon turn" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                  <div class="pt-3">
+                    <div class="mb-3">
+                      <label class="form-label" for="tone">น้ำเสียง</label>
+                      <select class="form-select" id="tone">
+                        <option value="">ตามสถานการณ์</option>
+                        <option value="formal">ทางการ</option>
+                        <option value="neutral">ปกติ</option>
+                        <option value="friendly">เป็นกันเอง</option>
+                        <option value="urgent">เร่งด่วน</option>
+                      </select>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label d-flex justify-content-between" for="sentencePauseMs"><span>เว้นระหว่างประโยค</span><output class="numbers" id="sentencePauseMs-value" for="sentencePauseMs"></output></label>
+                      <input type="range" class="form-range" id="sentencePauseMs" min="0" max="2000" step="100">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label d-flex justify-content-between" for="volume"><span>ความดัง</span><output class="numbers" id="volume-value" for="volume"></output></label>
+                      <input type="range" class="form-range" id="volume" min="0" max="100" step="5">
+                    </div>
+                    <button type="button" class="btn" id="reset"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>กลับไปใช้ค่าตามสถานการณ์</button>
+                  </div>
+                </details>
+              </div>
+              <div class="card-footer action">
+                <button type="submit" class="btn btn-primary" id="listen"><svg class="icon" aria-hidden="true"><use href="#i-player-play"/></svg><span>ฟังเสียง</span></button>
+                <button type="button" class="btn d-none" id="cancel"><svg class="icon" aria-hidden="true"><use href="#i-player-stop"/></svg>หยุดสร้างเสียง</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="col-lg-5 side">
+            <div class="card">
+              <div class="card-body">
+                <h2 class="card-title mb-2">จะอ่านว่า</h2>
+                <p class="spoken" id="spoken" aria-busy="false"></p>
+                <p class="spoken mt-3 d-none" id="spoken-english" lang="en-US"></p>
+                <div class="text-danger d-none" id="spoken-error"></div>
+              </div>
+
+              <div class="card-body" id="sound">
+                <h2 class="card-title mb-2">เสียง</h2>
+                <p class="mb-0" id="status" role="status"></p>
+                <div class="alert alert-warning mt-3 mb-0 d-none" role="alert" id="problem">
+                  <svg class="icon alert-icon" aria-hidden="true"><use href="#i-alert-triangle"/></svg>
+                  <div>
+                    <h3 class="alert-title" id="problem-title"></h3>
+                    <div id="problem-text"></div>
+                    <button type="button" class="btn mt-3 d-none" id="browser-voice"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg><span>ฟังด้วยเสียงของเบราว์เซอร์</span></button>
+                  </div>
+                </div>
+                <div class="d-none" id="result">
+                  <audio controls class="w-100 mt-3" id="audio"></audio>
+                  <p class="text-secondary mt-2 mb-0 d-none" id="notes"></p>
+                  <a class="btn mt-3" id="download"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>บันทึกไฟล์เสียง</a>
+                </div>
+                <p class="text-secondary mt-3 mb-0">บริการไม่เก็บไฟล์เสียงจากหน้านี้</p>
+              </div>
+
+              <div class="card-body">
+                <details class="more">
+                  <summary><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span>ข้อมูลสำหรับนักพัฒนา</span><svg class="icon turn" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                  <div class="pt-3">
+                    <dl class="facts" id="facts"></dl>
+                    <p>คำสั่งนี้ได้เฉพาะเสียงพูดของข้อความแรก เสียงนำ การอ่านซ้ำ และภาษาอังกฤษต่อกันในหน้านี้</p>
+                    <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                      <h3 class="form-label mb-0">คำสั่งเรียกบริการ</h3>
+                      <button type="button" class="btn btn-sm" id="copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>คัดลอกคำสั่ง</span></button>
+                    </div>
+                    <pre class="command" tabindex="0" aria-label="คำสั่งเรียกบริการ"><code id="command"></code></pre>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

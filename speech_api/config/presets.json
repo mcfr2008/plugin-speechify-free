@@ -1,0 +1,33 @@
+[
+  {
+    "name": "emergency", "when": "evacuation, fire",
+    "voice": "th-male-1", "tone": "urgent", "rate": 1.0,
+    "chime": "alarm", "repeat": 3, "queue": "emergency"
+  },
+  {
+    "name": "formal-announcement", "when": "company announcements",
+    "voice": "th-male-1", "tone": "formal", "rate": 0.9, "sentencePauseMs": 600,
+    "chime": "two-tone", "repeat": 2, "queue": "important", "politeParticle": true
+  },
+  {
+    "name": "reminder", "when": "meeting about to start",
+    "voice": "th-female-1", "tone": "neutral", "rate": 1.0,
+    "chime": "soft", "repeat": 1, "queue": "normal"
+  },
+  {
+    "name": "friendly", "when": "kiosk greeting",
+    "voice": "th-female-2", "tone": "friendly", "rate": 1.05,
+    "queue": "normal"
+  },
+  {
+    "name": "read-aloud", "when": "reading a page",
+    "voice": "th-female-1", "tone": "neutral", "rate": 1.0,
+    "queue": "none"
+  },
+  {
+    "name": "bilingual", "when": "visitors: as formal-announcement, then English",
+    "voice": "th-male-1", "tone": "formal", "rate": 0.9, "sentencePauseMs": 600,
+    "chime": "two-tone", "repeat": 2, "queue": "important", "politeParticle": true,
+    "thenLanguage": "en-US"
+  }
+]

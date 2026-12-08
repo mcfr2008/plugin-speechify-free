@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plugin-speechify-free"
+description = "A local Thai and English text-to-speech API with presets and voices."
+requires-python = ">=3.12,<3.13"  # misaki
+dynamic = ["version"]
+dependencies = [
+    # The service
+    "fastapi>=0.165,<1",
+    "httpx>=0.29,<1",
+    "lameenc>=1.9,<2",
+    "numpy>=2",
+    "onnxruntime>=1.32,<2",
+    "pydantic-settings>=2.16,<3",
+    "PyJWT>=2.15,<3",
+    "uvicorn>=0.55,<1",
+    # Thai. Exact: providers/ uses the insides of pythaitts
+    "pythainlp>=5.4,<6",
+    "pythaitts==1.0.0",
+    # English: misaki without its [en] extra, which brings in espeak-ng (GPL), and spaCy's small model (MIT) for it
+    "misaki==0.9.4",
+    "num2words>=0.5.14,<1",
+    "spacy>=3.8,<3.9",
+    "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2,<10"]
+
+[tool.setuptools]
+packages = ["speech_api", "speech_api.normalizer", "speech_api.providers"]
+
+[tool.setuptools.package-data]
+speech_api = ["config/*.json", "web/**/*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "speech_api.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

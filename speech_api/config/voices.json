@@ -1,0 +1,48 @@
+[
+  {
+    "name": "th-male-1", "language": "th-TH", "gender": "male", "character": "firm, formal",
+    "engines": [
+      { "engine": "makham", "voice": "newvoice_male" },
+      { "engine": "makham-small", "voice": "female" }
+    ]
+  },
+  {
+    "name": "th-female-1", "language": "th-TH", "gender": "female", "character": "polite, clear",
+    "engines": [
+      { "engine": "makham", "voice": "newvoice_female" },
+      { "engine": "som", "voice": "thai_som" },
+      { "engine": "makham-small", "voice": "female" }
+    ]
+  },
+  {
+    "name": "th-female-2", "language": "th-TH", "gender": "female", "character": "bright, friendly",
+    "engines": [
+      { "engine": "som", "voice": "thai_som" },
+      { "engine": "makham", "voice": "newvoice_female" },
+      { "engine": "makham-small", "voice": "female" }
+    ]
+  },
+  {
+    "name": "th-female-3", "language": "th-TH", "gender": "female", "character": "the small model: the fastest",
+    "engines": [
+      { "engine": "makham-small", "voice": "female" },
+      { "engine": "makham", "voice": "newvoice_female" }
+    ]
+  },
+  {
+    "name": "en-male-1", "language": "en-US", "gender": "male", "character": "American",
+    "engines": [{ "engine": "kokoro", "voice": "am_michael" }]
+  },
+  {
+    "name": "en-male-2", "language": "en-US", "gender": "male", "character": "American",
+    "engines": [{ "engine": "kokoro", "voice": "am_fenrir" }]
+  },
+  {
+    "name": "en-female-1", "language": "en-US", "gender": "female", "character": "American",
+    "engines": [{ "engine": "kokoro", "voice": "af_heart" }]
+  },
+  {
+    "name": "en-female-2", "language": "en-US", "gender": "female", "character": "American",
+    "engines": [{ "engine": "kokoro", "voice": "af_bella" }]
+  }
+]
